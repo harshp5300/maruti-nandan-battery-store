@@ -1,0 +1,145 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition:
+    box-shadow var(--duration) var(--ease-out),
+    border-color var(--duration) var(--ease-out);
+}
+
+.navbar--scrolled {
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 72px;
+}
+
+.navbar__brand {
+  min-width: 0;
+}
+
+.navbar__nav {
+  display: none;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.navbar__link {
+  position: relative;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.2rem;
+  height: 2px;
+  background: var(--color-primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  color: var(--color-navy);
+}
+
+.navbar__link--active::after,
+.navbar__link:hover::after {
+  transform: scaleX(1);
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar__icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--color-navy);
+  transition: background var(--duration-fast) var(--ease-out);
+}
+
+.navbar__icon-btn:hover {
+  background: var(--color-bg);
+}
+
+.navbar__wa {
+  display: none;
+  min-height: 42px;
+  padding: 0.55rem 1rem;
+}
+
+.navbar__menu-btn {
+  display: grid;
+}
+
+.navbar__mobile {
+  display: none;
+  border-top: 1px solid var(--color-border);
+  background: white;
+}
+
+.navbar__mobile--open {
+  display: block;
+}
+
+.navbar__mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem;
+}
+
+.navbar__mobile-link {
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.navbar__mobile-link.is-active,
+.navbar__mobile-link:hover {
+  background: var(--color-bg);
+  color: var(--color-primary);
+}
+
+@media (min-width: 1080px) {
+  .navbar__nav {
+    display: flex;
+  }
+
+  .navbar__wa {
+    display: inline-flex;
+  }
+
+  .navbar__menu-btn {
+    display: none;
+  }
+
+  .navbar__mobile {
+    display: none !important;
+  }
+}
+

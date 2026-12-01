@@ -1,0 +1,60 @@
+.home-categories {
+  background: var(--color-bg);
+}
+
+.home-featured {
+  background: white;
+}
+
+.home-featured__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.home-featured__head .section-lead {
+  margin-bottom: 0;
+}
+
+.home-finder {
+  background: var(--color-bg);
+}
+
+.home-services {
+  background: white;
+}
+
+.home-service-card {
+  padding: 1.4rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  height: 100%;
+  transition:
+    transform var(--duration) var(--ease-out),
+    box-shadow var(--duration) var(--ease-out);
+}
+
+.home-service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.home-service-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.45rem;
+}
+
+.home-service-card p {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.home-service-card a {
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: 0.875rem;
+}

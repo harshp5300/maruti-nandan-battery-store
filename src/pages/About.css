@@ -1,0 +1,114 @@
+.about-intro {
+  background: white;
+}
+
+.about-intro__grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.about-intro h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 1rem;
+  max-width: 18ch;
+}
+
+.about-intro p {
+  margin-bottom: 1rem;
+  max-width: 58ch;
+}
+
+.about-intro__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.about-intro__meta div {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 0.9rem;
+  background: var(--color-bg);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.about-intro__meta svg {
+  color: var(--color-primary);
+}
+
+.about-intro__panel {
+  padding: 1.75rem;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(160deg, #101827, #1d2939);
+  color: white;
+}
+
+.about-intro__panel h3 {
+  color: #fff;
+  margin-bottom: 1.25rem;
+}
+
+.about-intro__panel ul {
+  display: grid;
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-intro__panel li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.about-intro__panel svg {
+  color: #fca5a5;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.about-range {
+  background: var(--color-bg);
+}
+
+.about-range__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+.about-range__item {
+  display: block;
+  padding: 1.1rem 1.2rem;
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-navy);
+  transition:
+    border-color var(--duration-fast) var(--ease-out),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+.about-range__item:hover {
+  border-color: rgba(215, 25, 32, 0.35);
+  transform: translateY(-2px);
+  color: var(--color-primary);
+}
+
+@media (min-width: 860px) {
+  .about-intro__grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: start;
+  }
+
+  .about-range__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
