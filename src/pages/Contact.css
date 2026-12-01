@@ -1,0 +1,132 @@
+.contact-page__grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.contact-info,
+.contact-form-wrap {
+  padding: 1.75rem;
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+}
+
+.contact-info h2,
+.contact-form-wrap h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.35rem;
+}
+
+.contact-info__brand {
+  color: var(--color-primary);
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.contact-info > ul {
+  display: grid;
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-info > ul li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.contact-info > ul svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.contact-info__hours {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+}
+
+.contact-info__hours h3 {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.contact-info__hours ul {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.contact-info__hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.contact-info__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.contact-form-wrap > p {
+  margin-bottom: 1.25rem;
+  font-size: 0.925rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.contact-form span {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: white;
+}
+
+.contact-form .custom-select__trigger {
+  min-height: 48px;
+}
+
+.contact-form em {
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--color-primary-deep);
+}
+
+.contact-form__status {
+  font-size: 0.875rem;
+  color: var(--color-success);
+  margin: 0;
+}
+
+.contact-map iframe {
+  width: 100%;
+  min-height: 360px;
+  border: 0;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+}
+
+@media (min-width: 900px) {
+  .contact-page__grid {
+    grid-template-columns: 0.95fr 1.05fr;
+  }
+}

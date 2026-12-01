@@ -1,0 +1,105 @@
+.finder__controls {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.finder__controls label {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.finder__controls span {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.finder__controls .custom-select__trigger {
+  min-height: 48px;
+}
+
+.finder__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.finder__note {
+  font-size: 0.85rem;
+  max-width: 62ch;
+  margin: 0;
+}
+
+.finder__reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+  padding: 0.4rem 0.6rem;
+  border-radius: 999px;
+}
+
+.finder__reset:hover {
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+.finder__empty {
+  padding: 2rem;
+  text-align: center;
+  background: white;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+}
+
+.finder__results-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.finder__results-head h3 {
+  font-size: 1.15rem;
+}
+
+.finder__grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.finder__more {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 720px) {
+  .finder__controls {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .finder__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .finder__controls {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .finder:not(.finder--compact) .finder__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

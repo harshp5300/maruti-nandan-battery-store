@@ -1,0 +1,73 @@
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.brand-logo__img {
+  height: 42px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  border-radius: 6px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(16, 24, 39, 0.12);
+}
+
+.brand-logo__img--compact {
+  height: 34px;
+  max-width: 120px;
+}
+
+.brand-logo__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand-logo__name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--color-navy);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-logo__sub {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.brand-logo--footer .brand-logo__name,
+.brand-logo--footer .brand-logo__sub {
+  color: inherit;
+}
+
+.brand-logo--footer .brand-logo__name {
+  color: #fff;
+}
+
+.brand-logo--footer .brand-logo__sub {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.brand-logo--footer .brand-logo__img {
+  height: 48px;
+  max-width: 168px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 420px) {
+  .brand-logo__name {
+    font-size: 0.82rem;
+  }
+
+  .brand-logo__img {
+    height: 36px;
+    max-width: 118px;
+  }
+}
